@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Social</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="profile-container">
+        <div class="language-selector">
+            <img src="https://flagcdn.com/co.svg" alt="Español" class="flag" onclick="setLanguage('es')">
+            <img src="https://flagcdn.com/us.svg" alt="English" class="flag" onclick="setLanguage('en')">
+        </div>
+
+        <header class="profile-header">
+            <div class="cover-photo-container">
+                <img src="https://i.postimg.cc/y6gcpcvY/b60ac7e8-9139-43a5-9bef-285a67c4fb40-profile-banner-480.png" id="cover-photo" alt="Foto de portada"> 
+                </label>
+                <input type="file" id="cover-input" accept="image/*">
+            </div>
+            <div class="profile-picture-container">
+                <img src="https://i.postimg.cc/tgpsXV33/t-XPw-CGFJ-400x400-1.jpg" id="profile-picture" alt="Foto de perfil">
+                </label>
+                <input type="file" id="profile-input" accept="image/*">
+            </div>
+        </header>
+
+        <div class="profile-info">
+            <h1 class="profile-name" data-key="profile_name">GoddessAlfa</h1>
+            <p class="profile-bio" data-key="profile_bio">Aquí encontraras todas mis redes sociales.</p>
+        </div>
+
+        <main class="social-links">
+            <a href="https://www.youtube.com/c/ASMRbyGoddessAlfa" class="social-button youtube">
+                <i class="fa-brands fa-youtube"></i><span data-key="youtube">ASMR</span>
+            </a>
+            <a href="https://www.twitch.tv/goddessalfa" class="social-button twitch">
+                <i class="fa-brands fa-twitch"></i><span>Twitch</span>
+            </a>
+            <a href="https://www.whatsapp.com/channel/0029VavJVxZ1noywna4PVd1f" class="social-button whatsapp">
+                <i class="fa-brands fa-whatsapp"></i><span>Canal de WhatsApp</span>
+            </a>
+            <a href="https://x.com/goddessalfa" class="social-button x">
+                <i class="fa-brands fa-x-twitter"></i><span>X </span>
+            </a>
+            <a href="https://www.instagram.com/goddessalfa/" class="social-button instagram">
+                <i class="fa-brands fa-instagram"></i><span>Instagram</span>
+            </a>
+            <a href="https://store.steampowered.com/curator/44979896/" class="social-button steam">
+                <i class="fa-brands fa-steam"></i><span data-key="steam">Steam</span>          
+            </a>
+             <a href="https://discord.gg/FWeFavtuD3" class="social-button discord">
+                <i class="fa-brands fa-discord"></i><span>Discord</span>
+            </a>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

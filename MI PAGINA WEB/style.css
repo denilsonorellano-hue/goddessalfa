@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --primary-red: #c0392b;
+    --soft-red: #e74c3c;
+    --dark-bg: #1a1a1a;
+    --text-color: #f0f0f0;
+    --card-bg: rgba(44, 44, 44, 0.7);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: radial-gradient(circle, #922B21, #1C1C1C);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.profile-container {
+    width: 100%;
+    max-width: 800px;
+    background: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Selector de idioma */
+.language-selector {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+    display: flex;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.flag {
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.flag:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px var(--soft-red);
+}
+
+/* Encabezado y Fotos */
+.profile-header {
+    position: relative;
+    margin-bottom: 20px; /* Espacio para que la foto de perfil no se superponga */
+}
+
+.cover-photo-container {
+    position: relative;
+}
+
+#cover-photo {
+    width: 100%;
+    height: 270px; /* Similar a la proporción de X (1500x500) */
+    object-fit: cover;
+    display: block;
+}
+
+.profile-picture-container {
+    position: absolute;
+    bottom: -90px; /* Mitad de la altura para que sobresalga */
+    left: 30px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid var(--dark-bg);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    background: #333;
+}
+
+#profile-picture {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Iconos para editar fotos */
+input[type="file"] {
+    display: none;
+}
+
+.edit-icon {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.edit-icon:hover {
+    background: rgba(231, 76, 60, 0.8);
+}
+.cover-edit {
+    bottom: 15px;
+    right: 15px;
+    border-radius: 15px;
+    padding: 8px 12px;
+}
+.cover-edit span { margin-left: 8px; }
+.profile-edit {
+    bottom: 5px;
+    right: 5px;
+    font-size: 14px;
+}
+
+
+/* Información de Perfil */
+.profile-info {
+    padding: 0 30px 20px 30px;
+    text-align: left;
+    margin-left: 185px; /* Espacio para la foto de perfil */
+    margin-top: -10px;
+}
+
+.profile-name {
+    margin: 0;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.profile-bio {
+    margin: 5px 0 0;
+    font-size: 1em;
+    color: #b0b0b0;
+}
+
+/* Botones de Redes Sociales */
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 0 30px 30px 30px;
+}
+
+.social-button {
+    background: var(--primary-red);
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-button:hover {
+    transform: translateY(-5px) scale(1.03); /* Animación de elevación */
+    background-color: var(--soft-red);
+    box-shadow: 0 8px 20px rgba(231, 76, 60, 0.4);
+}
+
+.social-button i {
+    margin-right: 15px;
+    font-size: 1.5em;
+}
+
+/* Colores específicos para cada red */
+.youtube { background-color: #c0392b; }
+.youtube:hover { background-color: #e74c3c; }
+.twitch { background-color: #6441a5; }
+.twitch:hover { background-color: #7d5bbe; }
+.whatsapp { background-color: #25D366; }
+.whatsapp:hover { background-color: #2ecc71; }
+.x { background-color: #000000; }
+.x:hover { background-color: #333333; }
+.instagram { background: #d6249f; background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%); }
+.instagram:hover { transform: translateY(-5px) scale(1.03); }
+.steam { background-color: #1b2838; }
+.steam:hover { background-color: #2c3e50; }
+.discord { background-color: #5865F2; }
+.discord:hover { background-color: #6a75f5; }
